@@ -29,7 +29,7 @@ document.querySelectorAll("[data-page]").forEach(el=>el.addEventListener("click"
 const track = document.getElementById("artTrack");
 const trackWindow = document.querySelector(".art-track-window");
 const dots = [...document.querySelectorAll(".dot")];
-function visibleCards(){return window.innerWidth<=700?2:3}
+function visibleCards(){return window.innerWidth<=700?1:(window.innerWidth<=1024?2:3)}
 function maxIndex(){return images.length-visibleCards()}
 function updateGallery(){
   current=Math.max(0,Math.min(current,maxIndex()));
